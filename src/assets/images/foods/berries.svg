@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Strawberries">
+  <defs>
+    <linearGradient id="fbg-2906008675" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF3EC"/>
+      <stop offset="100%" stop-color="#DFE8DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-2906008675)"/>
+  
+        <ellipse cx="200" cy="300" rx="102" ry="22" fill="#000000" opacity="0.09"/>
+        <circle cx="154" cy="236" r="40" fill="#E11D48" stroke="#881337" stroke-width="4"/>
+        <circle cx="242" cy="236" r="40" fill="#E11D48" stroke="#881337" stroke-width="4"/>
+        <circle cx="198" cy="184" r="42" fill="#E11D48" stroke="#881337" stroke-width="4"/>
+        <path d="M180,142 L198,126 L216,142" fill="#22C55E" stroke="#15803D" stroke-width="3"/>
+        
+</svg>

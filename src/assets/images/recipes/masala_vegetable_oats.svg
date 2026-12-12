@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Masala Vegetable Oats">
+  <defs>
+    <linearGradient id="bg-1306937797" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF3EC"/>
+      <stop offset="100%" stop-color="#DFE8DC"/>
+    </linearGradient>
+    <radialGradient id="light-1306937797" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-1306937797)"/>
+  <rect width="800" height="500" fill="url(#light-1306937797)"/>
+  <path d="M635,0 L820,0 L820,210 Z" fill="#E3DDD0" opacity="0.65"/>
+  <g transform="translate(145,250) rotate(-14)" opacity="0.9"><rect x="-4" y="-10" width="8" height="130" rx="4" fill="#A6957E"/><path d="M-12,-46 L-12,-14 Q0,-4 12,-14 L12,-46 M-4,-46 L-4,-18 M4,-46 L4,-18" fill="none" stroke="#9AA3A0" stroke-width="3.2" stroke-linecap="round"/></g>
+  
+        <ellipse cx="400" cy="268" rx="190" ry="148" fill="#000000" opacity="0.09"/>
+        <circle cx="400" cy="252" r="172" fill="#FAFDF9" stroke="#CBD6C7" stroke-width="4"/>
+        <circle cx="400" cy="252" r="144" fill="#EFF4EC"/>
+        <circle cx="385" cy="240" r="112" fill="#D9922B" opacity="0.22"/>
+        <g transform="translate(485.4,292.3) rotate(37.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(342.8,255.5) rotate(199.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(456.2,212.9) rotate(2.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(401.0,321.1) rotate(164.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(358.4,224.1) rotate(327.0)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(487.1,256.3) rotate(129.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(310.3,295.9) rotate(292.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(410.6,212.2) rotate(94.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(449.5,299.7) rotate(257.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(286.4,233.6) rotate(59.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(459.9,232.1) rotate(222.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(368.5,307.7) rotate(24.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+        
+</svg>

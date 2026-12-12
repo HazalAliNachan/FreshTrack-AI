@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Cauliflower">
+  <defs>
+    <linearGradient id="fbg-3034608281" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1EFEA"/>
+      <stop offset="100%" stop-color="#E2DFD7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-3034608281)"/>
+  
+        <ellipse cx="200" cy="308" rx="92" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M178,215 L222,215 L212,292 L188,292 Z" fill="#65A30D" stroke="#365314" stroke-width="4"/>
+        <circle cx="152" cy="196" r="42" fill="#FFFBEB" stroke="#D6C69C" stroke-width="4"/>
+        <circle cx="248" cy="196" r="42" fill="#FFFBEB" stroke="#D6C69C" stroke-width="4"/>
+        <circle cx="200" cy="162" r="48" fill="#FFFBEB" stroke="#D6C69C" stroke-width="4"/>
+        
+</svg>

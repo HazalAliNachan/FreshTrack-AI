@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Bananas">
+  <defs>
+    <linearGradient id="fbg-945627623" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1EFEA"/>
+      <stop offset="100%" stop-color="#E2DFD7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-945627623)"/>
+  
+        <ellipse cx="205" cy="306" rx="105" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M110,255 Q195,290 292,180 Q312,155 294,142 Q212,235 118,226 Q98,236 110,255 Z" fill="#EAB308" stroke="#A16207" stroke-width="4"/>
+        <path d="M98,228 Q190,264 284,145 Q300,122 280,112 Q202,208 106,200 Q88,210 98,228 Z" fill="#FACC15" stroke="#A16207" stroke-width="4"/>
+        <rect x="275" y="102" width="18" height="24" rx="4" transform="rotate(28 275 102)" fill="#78350F"/>
+        
+</svg>

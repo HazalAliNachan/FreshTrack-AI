@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Bread">
+  <defs>
+    <linearGradient id="fbg-3122253140" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4EFE8"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-3122253140)"/>
+  
+        <ellipse cx="200" cy="284" rx="115" ry="26" fill="#000000" opacity="0.09"/>
+        <path d="M98,255 L98,175 Q98,122 195,122 Q292,122 292,175 L292,255 Q292,272 274,272 L116,272 Q98,272 98,255 Z" fill="#C47D3B" stroke="#8C4E19" stroke-width="5"/>
+        <path d="M126,255 L126,184 Q126,144 206,144 Q286,144 286,184 L286,255 Z" fill="#F5DFB0" stroke="#B67332" stroke-width="4"/>
+        <circle cx="176" cy="195" r="4" fill="#D5B278" opacity="0.65"/>
+        <circle cx="228" cy="212" r="5" fill="#D5B278" opacity="0.65"/>
+        <circle cx="195" cy="232" r="3.5" fill="#D5B278" opacity="0.65"/>
+        
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Overnight Apple &amp; Banana Oats Jar">
+  <defs>
+    <linearGradient id="bg-2036562993" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF1F0"/>
+      <stop offset="100%" stop-color="#DFE6E4"/>
+    </linearGradient>
+    <radialGradient id="light-2036562993" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-2036562993)"/>
+  <rect width="800" height="500" fill="url(#light-2036562993)"/>
+  <path d="M635,0 L820,0 L820,210 Z" fill="#E3DDD0" opacity="0.65"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="402" rx="120" ry="26" fill="#000000" opacity="0.1"/>
+        <rect x="306" y="118" width="188" height="274" rx="34" fill="#FFFFFF" fill-opacity="0.75" stroke="#CFD8D4" stroke-width="4"/>
+        <rect x="318" y="295" width="164" height="84" rx="20" fill="#F6EFE0"/>
+        <rect x="318" y="232" width="164" height="68" fill="#E3C996"/>
+        <rect x="318" y="170" width="164" height="65" fill="#FFFDF8"/>
+        <ellipse cx="400" cy="170" rx="82" ry="15" fill="#FDE68A"/>
+        <g transform="translate(439.5,268.1) rotate(33.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(327.4,259.6) rotate(195.5)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(461.6,202.6) rotate(358.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(404.0,283.6) rotate(160.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(343.6,219.1) rotate(323.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(503.5,252.6) rotate(125.5)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(359.8,274.6) rotate(288.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(407.7,201.8) rotate(90.5)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(464.4,305.5) rotate(253.0)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(343.5,245.4) rotate(55.5)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(471.2,224.1) rotate(218.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(370.5,318.6) rotate(20.5)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(372.3,218.0) rotate(183.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(481.9,271.2) rotate(345.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+        
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Spinach">
+  <defs>
+    <linearGradient id="fbg-3721156610" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4EFE8"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-3721156610)"/>
+  
+        <ellipse cx="200" cy="306" rx="95" ry="22" fill="#000000" opacity="0.09"/>
+        <g transform="translate(155,215) rotate(-22)">
+          <path d="M0,-85 C58,-68 68,20 0,72 C-68,20 -58,-68 0,-85 Z" fill="#236B3B" stroke="#164A27" stroke-width="4"/>
+          <path d="M0,-64 L0,84" stroke="#6EC484" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(238,202) rotate(18)">
+          <path d="M0,-82 C55,-65 65,18 0,70 C-65,18 -55,-65 0,-82 Z" fill="#2F854A" stroke="#184E29" stroke-width="4"/>
+          <path d="M0,-62 L0,84" stroke="#84D498" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(196,192)">
+          <path d="M0,-86 C58,-66 68,22 0,76 C-68,22 -58,-66 0,-86 Z" fill="#379857" stroke="#1B5B30" stroke-width="4"/>
+          <path d="M0,-65 L0,96" stroke="#9AE0AC" stroke-width="4.5" stroke-linecap="round"/>
+        </g>
+        
+</svg>

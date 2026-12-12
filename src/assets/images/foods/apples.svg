@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Apples">
+  <defs>
+    <linearGradient id="fbg-110766750" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F1E8"/>
+      <stop offset="100%" stop-color="#EAE3D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-110766750)"/>
+  
+        <ellipse cx="200" cy="306" rx="105" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M200,154 C155,132 108,164 114,226 C120,282 162,304 200,294 C238,304 280,282 286,226 C292,164 245,132 200,154 Z" fill="#DC2626" stroke="#991B1B" stroke-width="4"/>
+        <path d="M200,152 Q204,118 218,104" stroke="#78350F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M204,132 C232,112 254,126 236,148 C222,152 208,144 204,132 Z" fill="#22C55E" stroke="#15803D" stroke-width="3"/>
+        <ellipse cx="156" cy="196" rx="12" ry="22" transform="rotate(-18 156 196)" fill="#FFFFFF" opacity="0.3"/>
+        
+</svg>

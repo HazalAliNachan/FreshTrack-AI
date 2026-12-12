@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Avocado">
+  <defs>
+    <linearGradient id="fbg-435181689" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF1F0"/>
+      <stop offset="100%" stop-color="#DFE6E4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-435181689)"/>
+  
+        <ellipse cx="200" cy="308" rx="92" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M200,112 C236,112 268,186 268,238 C268,278 238,300 200,300 C162,300 132,278 132,238 C132,186 164,112 200,112 Z" fill="#166534" stroke="#14532D" stroke-width="4"/>
+        <path d="M200,126 C228,126 254,190 254,236 C254,268 230,286 200,286 C170,286 146,268 146,236 C146,190 172,126 200,126 Z" fill="#BEF264"/>
+        <circle cx="200" cy="238" r="30" fill="#78350F" stroke="#451A03" stroke-width="3"/>
+        
+</svg>

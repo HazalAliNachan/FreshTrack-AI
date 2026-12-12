@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Green Spinach Apple Detox Smoothie">
+  <defs>
+    <linearGradient id="bg-3520243743" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF1F0"/>
+      <stop offset="100%" stop-color="#DFE6E4"/>
+    </linearGradient>
+    <radialGradient id="light-3520243743" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-3520243743)"/>
+  <rect width="800" height="500" fill="url(#light-3520243743)"/>
+  <path d="M635,0 L820,0 L820,210 Z" fill="#E3DDD0" opacity="0.65"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="396" rx="115" ry="28" fill="#000000" opacity="0.1"/>
+        <rect x="440" y="62" width="12" height="190" rx="6" transform="rotate(14 440 62)" fill="#183B37"/>
+        <path d="M312,135 L488,135 L462,388 Q400,404 338,388 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#D1D8D4" stroke-width="4"/>
+        <path d="M322,165 L478,165 L454,376 Q400,390 346,376 Z" fill="#2F6F44"/>
+        <ellipse cx="400" cy="165" rx="78" ry="16" fill="#499B62"/>
+        <g transform="translate(474.6,254.4) rotate(3.0)"><path d="M0,-14 C10,-12 14,0 0,15 C-14,0 -10,-12 0,-14 Z" fill="#2E7D47" stroke="#1E5B31" stroke-width="1"/><path d="M0,-10 L0,13" stroke="#76C288" stroke-width="1.2" opacity="0.7"/></g>
+    <g transform="translate(321.9,292.3) rotate(165.5)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(407.2,219.9) rotate(328.0)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(444.3,292.3) rotate(130.5)"><path d="M0,-14 C10,-12 14,0 0,15 C-14,0 -10,-12 0,-14 Z" fill="#2E7D47" stroke="#1E5B31" stroke-width="1"/><path d="M0,-10 L0,13" stroke="#76C288" stroke-width="1.2" opacity="0.7"/></g>
+    <g transform="translate(298.0,237.3) rotate(293.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(448.0,235.0) rotate(95.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(374.8,300.6) rotate(258.0)"><path d="M0,-14 C10,-12 14,0 0,15 C-14,0 -10,-12 0,-14 Z" fill="#2E7D47" stroke="#1E5B31" stroke-width="1"/><path d="M0,-10 L0,13" stroke="#76C288" stroke-width="1.2" opacity="0.7"/></g>
+    <g transform="translate(355.2,190.4) rotate(60.5)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(454.0,266.3) rotate(223.0)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(319.8,269.8) rotate(25.5)"><path d="M0,-14 C10,-12 14,0 0,15 C-14,0 -10,-12 0,-14 Z" fill="#2E7D47" stroke="#1E5B31" stroke-width="1"/><path d="M0,-10 L0,13" stroke="#76C288" stroke-width="1.2" opacity="0.7"/></g>
+        
+</svg>

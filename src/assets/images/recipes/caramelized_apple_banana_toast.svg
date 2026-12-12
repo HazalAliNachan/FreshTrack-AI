@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Caramelized Apple &amp; Banana Toast">
+  <defs>
+    <linearGradient id="bg-818915580" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F1E8"/>
+      <stop offset="100%" stop-color="#EAE3D4"/>
+    </linearGradient>
+    <radialGradient id="light-818915580" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-818915580)"/>
+  <rect width="800" height="500" fill="url(#light-818915580)"/>
+  <path d="M-20,320 L185,500 L-20,500 Z" fill="#E3DDD0" opacity="0.72"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="264" rx="215" ry="155" fill="#000000" opacity="0.08"/>
+        <ellipse cx="400" cy="252" rx="212" ry="152" fill="#FFFFFF" stroke="#DFD6C5" stroke-width="4"/>
+        <ellipse cx="400" cy="252" rx="176" ry="122" fill="none" stroke="#DFD6C5" stroke-width="1.5" opacity="0.55"/>
+        <g transform="translate(335,235) rotate(-12)">
+          <rect x="-72" y="-58" width="144" height="118" rx="22" fill="#A7672A"/>
+          <rect x="-64" y="-50" width="128" height="102" rx="16" fill="#E9C788"/>
+          <path d="M-45,-32 Q0,-42 44,-28 Q50,12 36,36 Q-10,44 -48,26 Z" fill="#C97D32" opacity="0.88"/>
+          <g transform="translate(505.8,252.0) rotate(0.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+        </g>
+        <g transform="translate(465,268) rotate(8)">
+          <rect x="-72" y="-58" width="144" height="118" rx="22" fill="#9E5E24"/>
+          <rect x="-64" y="-50" width="128" height="102" rx="16" fill="#ECCD94"/>
+          <path d="M-42,-28 Q4,-38 46,-22 Q48,18 32,38 Q-14,40 -46,22 Z" fill="#E6A353" opacity="0.9"/>
+          <g transform="translate(358.5,275.8) rotate(162.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+        </g>
+        <g transform="translate(505.8,252.0) rotate(0.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(358.5,275.8) rotate(162.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(407.2,200.4) rotate(325.0)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(466.5,306.3) rotate(127.5)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(341.1,245.5) rotate(290.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(472.7,223.0) rotate(92.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(370.8,320.2) rotate(255.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(370.8,216.9) rotate(57.5)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(484.3,271.2) rotate(220.0)"><path d="M-12,4 C-6,-10 6,-10 12,4 Z" fill="#FEF9EB" stroke="#DC2626" stroke-width="2.2"/></g>
+    <g transform="translate(292.7,279.8) rotate(22.5)"><circle r="10.5" fill="#FDE68A" stroke="#D97706" stroke-width="1.2"/><circle r="7.5" fill="#FEF3C7"/><circle r="1.2" fill="#B45309" opacity="0.5"/></g>
+    <g transform="translate(428.2,214.2) rotate(185.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(428.0,307.6) rotate(347.5)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+        
+</svg>

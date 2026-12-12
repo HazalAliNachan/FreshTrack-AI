@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Tomatoes">
+  <defs>
+    <linearGradient id="fbg-1788330446" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4EFE8"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-1788330446)"/>
+  
+        <ellipse cx="200" cy="306" rx="112" ry="22" fill="#000000" opacity="0.09"/>
+        <circle cx="152" cy="236" r="56" fill="#DC2626" stroke="#991B1B" stroke-width="4"/>
+        <circle cx="246" cy="242" r="52" fill="#EF4444" stroke="#991B1B" stroke-width="4"/>
+        <circle cx="198" cy="184" r="54" fill="#E12D2D" stroke="#991B1B" stroke-width="4"/>
+        <path d="M198,132 L182,118 M198,132 L214,116 M198,132 L198,110" stroke="#15803D" stroke-width="5" stroke-linecap="round"/>
+        <ellipse cx="180" cy="166" rx="14" ry="7" transform="rotate(-25 180 166)" fill="#FFFFFF" opacity="0.35"/>
+        
+</svg>

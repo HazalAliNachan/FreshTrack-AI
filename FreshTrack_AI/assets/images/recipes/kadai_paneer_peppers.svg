@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Kadai Paneer &amp; Peppers">
+  <defs>
+    <linearGradient id="bg-161663205" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF1F0"/>
+      <stop offset="100%" stop-color="#DFE6E4"/>
+    </linearGradient>
+    <radialGradient id="light-161663205" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-161663205)"/>
+  <rect width="800" height="500" fill="url(#light-161663205)"/>
+  <path d="M635,0 L820,0 L820,210 Z" fill="#E3DDD0" opacity="0.65"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="268" rx="188" ry="148" fill="#000000" opacity="0.11"/>
+        <path d="M210,252 Q210,222 232,226 M590,252 Q590,222 568,226" fill="none" stroke="#9E572C" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="400" cy="252" r="162" fill="#B86B3B" stroke="#854520" stroke-width="4"/>
+        <circle cx="400" cy="252" r="144" fill="#C97D32"/>
+        <ellipse cx="385" cy="236" rx="108" ry="86" fill="#E6A353" opacity="0.45"/>
+        <path d="M350,245 Q400,205 450,248" fill="none" stroke="#FFFBEB" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+        <g transform="translate(457.7,288.1) rotate(45.0)"><rect x="-11" y="-9" width="22" height="18" rx="3.5" fill="#FBF6E8" stroke="#C79A52" stroke-width="1.5"/><path d="M-8,-6 L7,-6 L7,2" stroke="#D97706" stroke-width="2" opacity="0.45" fill="none"/></g>
+    <g transform="translate(292.0,249.0) rotate(207.5)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(444.9,228.4) rotate(10.0)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(388.9,304.8) rotate(172.5)"><path d="M-11,-3 Q0,-10 11,-2 Q4,8 -11,-3 Z" fill="#16A34A" stroke="#14532D" stroke-width="1.2"/></g>
+    <g transform="translate(336.0,194.8) rotate(335.0)"><rect x="-11" y="-9" width="22" height="18" rx="3.5" fill="#FBF6E8" stroke="#C79A52" stroke-width="1.5"/><path d="M-8,-6 L7,-6 L7,2" stroke="#D97706" stroke-width="2" opacity="0.45" fill="none"/></g>
+    <g transform="translate(460.6,260.4) rotate(137.5)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(323.3,279.7) rotate(300.0)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(434.6,183.3) rotate(102.5)"><path d="M-11,-3 Q0,-10 11,-2 Q4,8 -11,-3 Z" fill="#16A34A" stroke="#14532D" stroke-width="1.2"/></g>
+    <g transform="translate(427.7,289.2) rotate(265.0)"><rect x="-11" y="-9" width="22" height="18" rx="3.5" fill="#FBF6E8" stroke="#C79A52" stroke-width="1.5"/><path d="M-8,-6 L7,-6 L7,2" stroke="#D97706" stroke-width="2" opacity="0.45" fill="none"/></g>
+    <g transform="translate(315.0,230.0) rotate(67.5)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(511.3,226.6) rotate(230.0)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(368.1,290.3) rotate(32.5)"><path d="M-11,-3 Q0,-10 11,-2 Q4,8 -11,-3 Z" fill="#16A34A" stroke="#14532D" stroke-width="1.2"/></g>
+        
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Fish">
+  <defs>
+    <linearGradient id="fbg-1182390402" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F1E8"/>
+      <stop offset="100%" stop-color="#EAE3D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-1182390402)"/>
+  
+        <ellipse cx="200" cy="292" rx="115" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M112,188 Q205,146 288,186 L278,248 Q200,278 112,240 Z" fill="#F08A6C" stroke="#B44D31" stroke-width="4"/>
+        <path d="M148,175 L154,244 M192,168 L198,252 M238,174 L242,248" stroke="#FFE6DE" stroke-width="5" opacity="0.7"/>
+        
+</svg>

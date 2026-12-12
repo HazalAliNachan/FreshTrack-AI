@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Carrots">
+  <defs>
+    <linearGradient id="fbg-3560751886" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E7"/>
+      <stop offset="100%" stop-color="#ECE2CD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-3560751886)"/>
+  
+        <ellipse cx="200" cy="316" rx="102" ry="20" fill="#000000" opacity="0.09"/>
+        <g transform="translate(200,210) rotate(28)">
+          <path d="M-24,-92 L24,-92 L6,105 Q0,118 -6,105 Z" fill="#F97316" stroke="#C2410C" stroke-width="4"/>
+          <path d="M0,-92 L-16,-132 M0,-92 L0,-138 M0,-92 L16,-132" stroke="#16A34A" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(172,222) rotate(-18)">
+          <path d="M-22,-84 L22,-84 L5,96 Q0,108 -5,96 Z" fill="#FB923C" stroke="#C2410C" stroke-width="4"/>
+          <path d="M0,-84 L-14,-120 M0,-84 L0,-126 M0,-84 L14,-120" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        
+</svg>

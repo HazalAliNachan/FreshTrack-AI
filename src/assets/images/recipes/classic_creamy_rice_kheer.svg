@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Classic Creamy Rice Kheer">
+  <defs>
+    <linearGradient id="bg-2033840841" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF1F0"/>
+      <stop offset="100%" stop-color="#DFE6E4"/>
+    </linearGradient>
+    <radialGradient id="light-2033840841" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-2033840841)"/>
+  <rect width="800" height="500" fill="url(#light-2033840841)"/>
+  <path d="M635,0 L820,0 L820,210 Z" fill="#E3DDD0" opacity="0.65"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="270" rx="170" ry="135" fill="#000000" opacity="0.1"/>
+        <circle cx="400" cy="252" r="154" fill="#D4AF63" stroke="#9B7732" stroke-width="5"/>
+        <circle cx="400" cy="252" r="136" fill="#F7F1E3"/>
+        <ellipse cx="388" cy="238" rx="95" ry="74" fill="#FFFDF8" opacity="0.5"/>
+        <g transform="translate(463.3,267.2) rotate(21.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(312.3,273.6) rotate(183.5)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(419.7,226.8) rotate(346.0)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(420.3,294.8) rotate(148.5)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(316.2,220.5) rotate(311.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(447.3,246.0) rotate(113.5)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(356.1,289.9) rotate(276.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(388.5,189.0) rotate(78.5)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(439.1,273.3) rotate(241.0)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(321.8,253.3) rotate(43.5)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+        
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Garlic">
+  <defs>
+    <linearGradient id="fbg-980043899" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1EFEA"/>
+      <stop offset="100%" stop-color="#E2DFD7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-980043899)"/>
+  
+        <ellipse cx="200" cy="304" rx="95" ry="22" fill="#000000" opacity="0.09"/>
+        <path d="M200,108 C208,142 264,174 264,234 C264,274 236,292 200,292 C164,292 136,274 136,234 C136,174 192,142 200,108 Z" fill="#FAF5EB" stroke="#C8BCA8" stroke-width="4"/>
+        <path d="M200,126 Q172,210 176,288 M200,126 Q228,210 224,288" fill="none" stroke="#D6C8B4" stroke-width="3"/>
+        <ellipse cx="268" cy="262" rx="22" ry="15" transform="rotate(-24 268 262)" fill="#FFFDF8" stroke="#C8BCA8" stroke-width="3.5"/>
+        
+</svg>

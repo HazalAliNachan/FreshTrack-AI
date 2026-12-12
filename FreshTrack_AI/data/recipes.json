@@ -1,0 +1,2574 @@
+[
+  {
+    "name": "Kanda Batata Poha",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/indian_breakfast_spread.jpg",
+    "description": "Classic Maharashtrian flattened rice sautéed with onions, potatoes, mustard seeds, turmeric, and fresh lemon.",
+    "calories_est": 290,
+    "instructions": "1. Rinse flattened rice (poha) gently in water and drain so it softens without turning mushy.\n2. Heat oil in a pan, crackle mustard seeds and cumin, then sauté chopped onions and diced potatoes until tender.\n3. Add turmeric, green chilli, and salt; fold in the softened poha and steam on low heat for 3 minutes.\n4. Finish with fresh lemon juice and coriander leaves.",
+    "ingredients": [
+      {
+        "name": "Poha",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Masala Vegetable Oats",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegan",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/masala_vegetable_oats.svg",
+    "description": "Warm savory spiced oats cooked with carrots, tomatoes, onions, and garden peas.",
+    "calories_est": 240,
+    "instructions": "1. Heat 1 tsp oil and sauté chopped onions and tomatoes until soft.\n2. Stir in finely diced carrots, turmeric, cumin powder, and salt.\n3. Add rolled oats and 2 cups water; simmer for 5-6 minutes until creamy.\n4. Garnish with chopped coriander.",
+    "ingredients": [
+      {
+        "name": "Oats",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Paneer Bhurji Toast",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/paneer_bhurji_toast.svg",
+    "description": "Protein-rich scrambled cottage cheese cooked with onions and tomatoes served over crisp toasted bread.",
+    "calories_est": 360,
+    "instructions": "1. Heat butter or oil in a skillet and sauté finely chopped onions and tomatoes with turmeric and red chilli powder.\n2. Crumble fresh paneer into the pan, season with salt and garam masala, and toss for 3 minutes.\n3. Toast bread slices until golden and spoon warm paneer bhurji generously on top.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Aloo Paratha",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 2,
+    "image_path": "assets/images/recipes/aloo_paratha.svg",
+    "description": "Whole wheat flatbread stuffed with spiced mashed potatoes and onions, griddled until golden.",
+    "calories_est": 410,
+    "instructions": "1. Knead whole wheat flour with water and a pinch of salt into a soft dough.\n2. Boil and mash potatoes with finely chopped onions, cumin, coriander, and salt.\n3. Roll dough balls around the potato filling and cook on a hot griddle with a brush of ghee or oil.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Wheat Flour",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Rava Upma",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/vegetable_rava_upma.svg",
+    "description": "South Indian roasted semolina breakfast simmered with carrots, onions, and tempering spices.",
+    "calories_est": 280,
+    "instructions": "1. Dry roast semolina (rava) on low flame for 4 minutes until fragrant and set aside.\n2. Crackle mustard seeds in oil, sauté onions, carrots, and tomatoes.\n3. Pour 2.5 cups boiling water with salt, then slowly whisk in semolina while stirring to avoid lumps. Cover for 2 minutes.",
+    "ingredients": [
+      {
+        "name": "Semolina",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Spinach Egg Bhurji",
+    "category": "Indian Breakfast",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/spinach_egg_bhurji.svg",
+    "description": "Spiced Indian-style scrambled eggs folded with fresh baby spinach, onions, and tomatoes.",
+    "calories_est": 310,
+    "instructions": "1. Sauté diced onions and tomatoes in oil with turmeric and cumin until softened.\n2. Add chopped spinach and wilt for 2 minutes.\n3. Crack in eggs, season with salt and pepper, and scramble gently until softly set.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Besan Vegetable Chilla",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/besan_vegetable_chilla.svg",
+    "description": "Savory chickpea flour crepes studded with grated carrots, onions, tomatoes, and spinach.",
+    "calories_est": 265,
+    "instructions": "1. Whisk chickpea flour (besan) with water, turmeric, ajwain, and salt into a pourable batter.\n2. Fold in finely chopped onions, tomatoes, spinach, and grated carrots.\n3. Ladle onto a lightly oiled hot skillet and cook 2-3 minutes per side until crisp.",
+    "ingredients": [
+      {
+        "name": "Chickpea Flour",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Spinach",
+        "quantity": 50,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Banana Milk Dalia Porridge",
+    "category": "Indian Breakfast",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/banana_milk_dalia_porridge.svg",
+    "description": "Comforting cracked wheat porridge simmered in milk and topped with sweet sliced bananas and apples.",
+    "calories_est": 320,
+    "instructions": "1. Toast cracked wheat or oats lightly in a pot.\n2. Add milk and a splash of water; simmer gently until tender and creamy.\n3. Top with sliced ripe bananas, diced apples, and a pinch of cardamom.",
+    "ingredients": [
+      {
+        "name": "Milk",
+        "quantity": 0.5,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Oats",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Apples",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Homestyle Palak Paneer",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/paneer_curry_bowl.jpg",
+    "description": "Velvety iron-rich spinach puree simmered with garlic, onions, tomatoes, and soft paneer cubes.",
+    "calories_est": 380,
+    "instructions": "1. Blanch fresh spinach in boiling water for 2 minutes, transfer to cold water, and blend into a smooth puree.\n2. Sauté chopped onions, garlic, and tomatoes with cumin and garam masala.\n3. Pour in the spinach puree, simmer 5 minutes, and fold in cubed paneer.",
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Dal Tadka & Jeera Rice",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 35,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/dal_tadka_jeera_rice.svg",
+    "description": "Comforting yellow lentils tempered with cumin, garlic, onions, and tomatoes served alongside steamed cumin rice.",
+    "calories_est": 430,
+    "instructions": "1. Pressure cook rinsed yellow lentils (toor dal) with turmeric and water until creamy.\n2. Steam rice in a separate pot tempered with cumin seeds.\n3. Prepare tadka by sautéing garlic, onions, and tomatoes in oil with red chilli; pour over dal and serve with rice.",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Punjabi Chana Masala",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 35,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/punjabi_chana_masala.svg",
+    "description": "Hearty chickpeas braised in a spiced onion-tomato masala gravy.",
+    "calories_est": 390,
+    "instructions": "1. Sauté finely chopped onions, garlic, and ginger until deeply golden.\n2. Add pureed tomatoes, coriander powder, cumin, turmeric, and chana masala spice.\n3. Stir in cooked chickpeas with simmering liquid and cook 12 minutes until thick. Serve with rice.",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Rice",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Aloo Matar Curry",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/aloo_matar_curry.svg",
+    "description": "Everyday North Indian potato and green pea curry in a lightly spiced tomato gravy.",
+    "calories_est": 330,
+    "instructions": "1. Sauté onions and garlic in oil until translucent, then cook chopped tomatoes with turmeric and coriander powder.\n2. Toss in cubed potatoes and green peas with 1.5 cups water.\n3. Cover and simmer 15 minutes until potatoes are fork-tender.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Green Peas",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Masala Pulao",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/vegetable_masala_pulao.svg",
+    "description": "Fragrant one-pot basmati rice cooked with diced carrots, potatoes, onions, tomatoes, and whole spices.",
+    "calories_est": 370,
+    "instructions": "1. Rinse and soak rice for 15 minutes.\n2. Sauté sliced onions, diced carrots, potatoes, and tomatoes with cumin and garam masala.\n3. Add drained rice and 2x water, cover tightly, and simmer 12 minutes until fluffy.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Paneer Tomato Masala",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/paneer_tomato_masala.svg",
+    "description": "Soft cottage cheese cubes simmered in a rich, mildly spiced onion-tomato and yogurt gravy.",
+    "calories_est": 420,
+    "instructions": "1. Blend onions and tomatoes into a smooth puree and cook down with ginger-garlic and Kashmiri chilli.\n2. Whisk in yogurt on low heat so it stays silky.\n3. Add paneer cubes and simmer for 5 minutes with kasuri methi.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": true
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Rajma Chawal Bowl",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 40,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/rajma_chawal_bowl.svg",
+    "description": "Slow-simmered red kidney beans in spiced tomato onion gravy served over warm rice.",
+    "calories_est": 440,
+    "instructions": "1. Boil soaked kidney beans until tender.\n2. Sauté onions, garlic, and grated tomatoes with cumin and rajma spices.\n3. Combine beans with masala and simmer 15 minutes until thick. Serve with steamed rice.",
+    "ingredients": [
+      {
+        "name": "Kidney Beans",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "South Indian Curd Rice",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/south_indian_curd_rice.jpg",
+    "description": "Cooling yogurt-tossed rice tempered with mustard seeds, grated carrots, and curry leaves.",
+    "calories_est": 320,
+    "instructions": "1. Mash warm cooked rice lightly and let cool slightly.\n2. Stir in fresh yogurt, a splash of milk, grated carrots, and salt.\n3. Temper with mustard seeds and curry leaves in 1 tsp oil and fold in.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.1,
+        "unit": "litres",
+        "is_optional": true
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Moong Khichdi",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegan",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/vegetable_moong_khichdi.svg",
+    "description": "Soothing one-pot rice and lentil porridge with carrots, potatoes, spinach, and cumin.",
+    "calories_est": 340,
+    "instructions": "1. Rinse rice and lentils together.\n2. Sauté cumin, onions, diced carrots, potatoes, and tomatoes in a pressure cooker.\n3. Add rice, lentils, chopped spinach, turmeric, and 4 cups water; cook until soft and comforting.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Lentils",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": true
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Aloo Palak Dry Stir-Fry",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegan",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/aloo_palak_dry_stir_fry.svg",
+    "description": "Garlic-kissed pan-roasted potatoes tossed with fresh chopped spinach and mild spices.",
+    "calories_est": 270,
+    "instructions": "1. Sauté sliced garlic and onions in oil, then cook diced potatoes covered until crisp-tender.\n2. Add turmeric, cumin, and chopped fresh spinach.\n3. Toss uncovered until spinach wilts and moisture evaporates.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Dhaba Style Egg Curry",
+    "category": "Indian Dinner",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 2,
+    "image_path": "assets/images/recipes/dhaba_style_egg_curry.svg",
+    "description": "Hard-boiled eggs simmered in a rich roasted onion, tomato, and garlic gravy.",
+    "calories_est": 395,
+    "instructions": "1. Boil eggs for 9 minutes, peel, prick lightly, and sear in a pan with a pinch of turmeric.\n2. Sauté onions, garlic, and tomatoes until glossy and thick.\n3. Add water, garam masala, and simmer eggs for 6 minutes. Serve with rice.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Rice",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Kadai Paneer & Peppers",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/kadai_paneer_peppers.svg",
+    "description": "Wok-tossed paneer with chunky onions, tomatoes, bell peppers, and freshly crushed coriander seeds.",
+    "calories_est": 410,
+    "instructions": "1. Dry roast coriander seeds and red chillies, then crush coarsely.\n2. Stir-fry cubed onions and bell peppers on high heat.\n3. Add tomato puree, spices, and paneer cubes; toss until coated.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bell Peppers",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Home Style Chicken Curry",
+    "category": "Indian Dinner",
+    "dietary_category": "Non-Vegetarian",
+    "cooking_time": 40,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/home_style_chicken_curry.svg",
+    "description": "Classic slow-simmered chicken curry with caramelized onions, tomatoes, garlic, and warm spices.",
+    "calories_est": 460,
+    "instructions": "1. Brown sliced onions and garlic in oil until golden.\n2. Cook down chopped tomatoes with turmeric, coriander, and chicken masala.\n3. Add chicken pieces, sear 5 minutes, add 1 cup warm water, and simmer 20 minutes until tender.",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": 400,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Tomato Garlic Rasam & Rice",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/tomato_garlic_rasam_rice.svg",
+    "description": "Tangy spiced South Indian tomato-pepper soup served steaming over soft rice.",
+    "calories_est": 280,
+    "instructions": "1. Crush tomatoes with garlic, black pepper, cumin, and turmeric.\n2. Simmer in 2.5 cups water with salt for 10 minutes.\n3. Temper mustard seeds in oil and pour over rasam. Serve with rice.",
+    "ingredients": [
+      {
+        "name": "Tomatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Aloo Gobi Masala",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/aloo_gobi_masala.svg",
+    "description": "Roasted cauliflower florets and potatoes tossed with turmeric, onions, and tomatoes.",
+    "calories_est": 295,
+    "instructions": "1. Sauté cumin, onions, and tomatoes until soft.\n2. Add cubed potatoes and cauliflower florets with turmeric and coriander powder.\n3. Cook covered on low heat for 15 minutes until tender.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Cauliflower",
+        "quantity": 300,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Spinach Dal Fry",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/spinach_dal_fry.svg",
+    "description": "Nutritious yellow lentils cooked with fresh chopped spinach, garlic, and tomatoes.",
+    "calories_est": 310,
+    "instructions": "1. Simmer lentils with turmeric until soft.\n2. Sauté garlic, onions, and tomatoes, then add chopped spinach until wilted.\n3. Combine with cooked lentils and simmer 5 minutes.",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Crisp Potato Aloo Tikki",
+    "category": "Snacks",
+    "dietary_category": "Vegan",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/crisp_potato_aloo_tikki.svg",
+    "description": "Golden pan-seared spiced potato patties with onions and herbs.",
+    "calories_est": 260,
+    "instructions": "1. Boil, peel, and mash potatoes with finely diced onions, cumin, chilli powder, and salt.\n2. Shape into flat medallions and dust lightly with rice flour or breadcrumbs.\n3. Shallow-fry on a skillet until crisp and golden on both sides.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Masala Bread Omelette",
+    "category": "Snacks",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/recipes/masala_bread_omelette.svg",
+    "description": "Street-style spiced omelette folded directly around toasted bread slices.",
+    "calories_est": 340,
+    "instructions": "1. Beat eggs with finely chopped onions, tomatoes, salt, and pepper.\n2. Pour into a greased skillet, place two slices of bread on the wet egg, and flip once set.\n3. Fold edges over and toast until golden.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Banana Oat Energy Pancakes",
+    "category": "Snacks",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/banana_oat_energy_pancakes.svg",
+    "description": "Flourless blender pancakes made from ripe bananas, oats, milk, and eggs.",
+    "calories_est": 295,
+    "instructions": "1. Blend ripe bananas, oats, milk, an egg, and cinnamon until smooth.\n2. Pour small ladles onto a warm non-stick pan.\n3. Cook 2 minutes per side until bubbles appear and bottoms are golden.",
+    "ingredients": [
+      {
+        "name": "Bananas",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Oats",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.15,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Eggs",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Roasted Paneer Tikka Skewers",
+    "category": "Snacks",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Medium",
+    "servings": 2,
+    "image_path": "assets/images/recipes/roasted_paneer_tikka_skewers.svg",
+    "description": "Yogurt-marinated paneer and onion cubes seared until charred and smoky.",
+    "calories_est": 330,
+    "instructions": "1. Whisk thick yogurt with turmeric, cumin, paprika, lemon juice, and salt.\n2. Coat cubed paneer and onions in the marinade for 15 minutes.\n3. Sear on a hot grill pan until edges char lightly.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Garlic Herb Bread Croutons & Bruschetta",
+    "category": "Snacks",
+    "dietary_category": "Vegan",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/garlic_herb_bread_croutons_bruschetta.svg",
+    "description": "Smart way to use day-old bread topped with diced ripe tomatoes, garlic, and olive oil.",
+    "calories_est": 230,
+    "instructions": "1. Slice bread and toast in a pan or oven until crisp, then rub with a halved garlic clove.\n2. Toss diced tomatoes with finely minced onions, herbs, salt, and oil.\n3. Spoon fresh tomato mixture onto warm toast just before serving.",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Spiced Chickpea Spinach Chaat",
+    "category": "Snacks",
+    "dietary_category": "Vegan",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/spiced_chickpea_spinach_chaat.svg",
+    "description": "Tangy protein-packed salad snack with chickpeas, onions, tomatoes, and fresh spinach.",
+    "calories_est": 245,
+    "instructions": "1. Toss cooked chickpeas in a mixing bowl with chopped onions, tomatoes, and shredded baby spinach.\n2. Season with chaat masala, roasted cumin, and fresh lemon juice.\n3. Serve immediately.",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 50,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Classic Tomato Basil Soup & Toast",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/classic_tomato_basil_soup_toast.svg",
+    "description": "Velvety roasted tomato and carrot soup served with golden garlic bread.",
+    "calories_est": 270,
+    "instructions": "1. Sauté onions, garlic, diced carrots, and chopped tomatoes in a pot.\n2. Add 2 cups vegetable stock or water and simmer 15 minutes until soft.\n3. Blend until smooth, season with black pepper, and serve with toasted bread.",
+    "ingredients": [
+      {
+        "name": "Tomatoes",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Spinach & Garlic Cream Pasta",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/spinach_garlic_cream_pasta.svg",
+    "description": "Al dente pasta tossed in a quick light milk-garlic sauce with wilted spinach and tomatoes.",
+    "calories_est": 430,
+    "instructions": "1. Boil pasta in salted water until al dente, reserving 1/4 cup pasta water.\n2. Sauté garlic and tomatoes, splash in milk, and simmer until slightly thickened.\n3. Fold in spinach and pasta with black pepper.",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 120,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.2,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Herb Roasted Potato & Carrot Bake",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegan",
+    "cooking_time": 35,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/herb_roasted_potato_carrot_bake.svg",
+    "description": "Caramelized sheet-pan potatoes, carrots, and onions roasted with garlic and herbs.",
+    "calories_est": 290,
+    "instructions": "1. Cut potatoes, carrots, and onions into even bite-sized wedges.\n2. Toss with oil, minced garlic, salt, pepper, and dried herbs.\n3. Roast at 200°C (or pan-roast covered then uncovered) for 25-30 minutes until crisp.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Savory Spinach & Cheese Strata",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 35,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/savory_spinach_cheese_strata.svg",
+    "description": "Baked savory bread pudding transforming aging bread, milk, eggs, and spinach into a comforting meal.",
+    "calories_est": 390,
+    "instructions": "1. Cube bread and layer in a baking dish with wilted spinach and crumbled paneer or cheese.\n2. Whisk eggs with milk, salt, and pepper and pour evenly over the bread.\n3. Bake at 180°C for 25 minutes until puffed and golden.",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.25,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Eggs",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Paneer",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Fried Rice",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/vegetable_fried_rice.svg",
+    "description": "High-heat wok fried rice ideal for using leftover cooked rice, carrots, onions, and spinach.",
+    "calories_est": 350,
+    "instructions": "1. Heat oil in a wide wok and sauté garlic, diced carrots, and onions on high heat.\n2. Toss in cold cooked rice, soy sauce, and white pepper.\n3. Fold in shredded spinach for the final 60 seconds.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 250,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Paneer & Vegetable Stir-Fry Rice Bowl",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/paneer_vegetable_stir_fry_rice_bowl.svg",
+    "description": "Crisp golden paneer cubes tossed with carrots, spinach, and garlic over steamed rice.",
+    "calories_est": 430,
+    "instructions": "1. Pan-sear paneer cubes until golden on edges.\n2. Stir-fry julienned carrots, onions, and garlic, then fold in spinach.\n3. Toss with paneer, soy/lemon glaze, and serve over rice.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Tomato Shakshuka Baked Eggs",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/tomato_shakshuka_baked_eggs.svg",
+    "description": "Eggs poached gently in a spiced tomato, onion, and garlic skillet sauce served with warm bread.",
+    "calories_est": 355,
+    "instructions": "1. Sauté onions and garlic in olive oil, add diced tomatoes, cumin, and paprika; simmer 10 minutes.\n2. Make small wells in the sauce and crack in the eggs.\n3. Cover and simmer 5 minutes until whites set. Serve with toasted bread.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Egg & Vegetable Fried Rice",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/egg_vegetable_fried_rice.svg",
+    "description": "Quick high-protein fried rice with scrambled eggs, carrots, onions, and garlic.",
+    "calories_est": 410,
+    "instructions": "1. Scramble eggs in a hot wok and set aside.\n2. Stir-fry garlic, diced carrots, and onions until crisp-tender.\n3. Toss in rice, soy sauce, and scrambled eggs until steaming hot.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 220,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Eggs",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Spanish Potato & Spinach Tortilla",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 30,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/spanish_potato_spinach_tortilla.svg",
+    "description": "Thick skillet omelette layered with tender pan-fried potatoes, onions, and spinach.",
+    "calories_est": 345,
+    "instructions": "1. Thinly slice potatoes and onions; cook gently in oil until tender.\n2. Fold in chopped spinach and pour beaten seasoned eggs over the mixture.\n3. Cook low until set, flip onto a plate, and brown the other side.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 5,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Herb Grilled Chicken & Roasted Carrots",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Non-Vegetarian",
+    "cooking_time": 35,
+    "difficulty": "Medium",
+    "servings": 2,
+    "image_path": "assets/images/recipes/herb_grilled_chicken_roasted_carrots.svg",
+    "description": "Garlic-herb marinated chicken paired with honey-roasted carrots and mashed potatoes.",
+    "calories_est": 470,
+    "instructions": "1. Marinate chicken with minced garlic, lemon, olive oil, salt, and herbs.\n2. Roast carrot sticks and potato chunks until caramelized.\n3. Sear chicken 6 minutes per side until cooked through and serve together.",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": 350,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Garlic Tomato Pan-Seared Fish",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Non-Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Medium",
+    "servings": 2,
+    "image_path": "assets/images/recipes/garlic_tomato_pan_seared_fish.svg",
+    "description": "Flaky white fish fillets simmered briefly in a bright garlic, tomato, and spinach pan sauce.",
+    "calories_est": 360,
+    "instructions": "1. Season fish fillets with salt, pepper, and lemon.\n2. Sear fish 3 minutes per side and transfer to a plate.\n3. Sauté garlic, tomatoes, and spinach in the pan; return fish for 2 minutes and serve with rice.",
+    "ingredients": [
+      {
+        "name": "Fish",
+        "quantity": 300,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Garlic",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "One-Pan Chicken & Spinach Rice",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Non-Vegetarian",
+    "cooking_time": 35,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/one_pan_chicken_spinach_rice.svg",
+    "description": "Savory rice pilaf cooked with diced chicken, onions, tomatoes, and fresh spinach.",
+    "calories_est": 445,
+    "instructions": "1. Brown diced chicken with onions and garlic in a deep skillet.\n2. Stir in chopped tomatoes, rice, and chicken stock or water.\n3. Simmer covered 15 minutes until rice is tender, then fold in spinach.",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "quantity": 300,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 220,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Roasted Carrot & Chickpea Buddha Bowl",
+    "category": "Vegan Recipes",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/vegan_grain_bowl.jpg",
+    "description": "Wholesome grain bowl featuring cumin-roasted carrots, spiced chickpeas, wilted spinach, tomatoes, and rice.",
+    "calories_est": 410,
+    "instructions": "1. Roast carrot batons and chickpeas with cumin, paprika, and olive oil for 20 minutes.\n2. Wilt spinach with a touch of garlic.\n3. Assemble warm rice, roasted carrots, chickpeas, spinach, and fresh cherry tomatoes in a bowl.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Chickpeas",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Coconut Spinach Red Lentil Curry",
+    "category": "Vegan Recipes",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/coconut_spinach_red_lentil_curry.svg",
+    "description": "Creamy plant-based lentil curry infused with tomatoes, garlic, ginger, and wilted spinach.",
+    "calories_est": 365,
+    "instructions": "1. Sauté onions, garlic, and spices until fragrant.\n2. Add tomatoes, lentils, coconut milk, and water; simmer 18 minutes.\n3. Stir in fresh spinach until wilted and serve over rice.",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Mediterranean Tomato & Chickpea Salad",
+    "category": "Vegan Recipes",
+    "dietary_category": "Vegan",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/mediterranean_tomato_chickpea_salad.svg",
+    "description": "No-cook crisp salad of ripe tomatoes, chickpeas, shredded carrots, and spinach with lemon dressing.",
+    "calories_est": 260,
+    "instructions": "1. Toss chopped tomatoes, shredded carrots, baby spinach, onions, and rinsed chickpeas.\n2. Whisk lemon juice, olive oil, garlic, salt, and oregano.\n3. Drizzle dressing and toss well.",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 180,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Spiced Potato & Carrot Vegan Hash",
+    "category": "Vegan Recipes",
+    "dietary_category": "Vegan",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/spiced_potato_carrot_vegan_hash.svg",
+    "description": "Crispy pan-fried potato and carrot cubes with caramelized onions and wilted greens.",
+    "calories_est": 285,
+    "instructions": "1. Dice potatoes and carrots small for quick cooking.\n2. Pan-fry in oil with onions, garlic, and smoked paprika until browned.\n3. Toss in chopped spinach for the final minute.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Green Banana Spinach Smoothie Bowl",
+    "category": "Vegan Recipes",
+    "dietary_category": "Vegan",
+    "cooking_time": 10,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/green_smoothie_bowl.jpg",
+    "description": "Thick blended bowl of ripe bananas, fresh spinach, apples, and toasted oats.",
+    "calories_est": 270,
+    "instructions": "1. Blend frozen or ripe bananas with baby spinach, diced apple, and a splash of water or plant milk.\n2. Pour into a chilled bowl.\n3. Top with rolled oats and extra sliced fruit.",
+    "ingredients": [
+      {
+        "name": "Bananas",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Apples",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Oats",
+        "quantity": 30,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Apple Cinnamon Yogurt Parfait",
+    "category": "Desserts",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/healthy_fruit_dessert.jpg",
+    "description": "Layered fresh apples, ripe bananas, creamy yogurt, and lightly toasted oats.",
+    "calories_est": 255,
+    "instructions": "1. Toast oats in a dry pan for 3 minutes until nutty.\n2. Layer yogurt, sliced apples, sliced bananas, and toasted oats in glasses.\n3. Dust lightly with cinnamon.",
+    "ingredients": [
+      {
+        "name": "Apples",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Oats",
+        "quantity": 50,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Classic Creamy Rice Kheer",
+    "category": "Desserts",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 35,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/classic_creamy_rice_kheer.svg",
+    "description": "Traditional slow-simmered Indian rice pudding in rich milk scented with cardamom.",
+    "calories_est": 340,
+    "instructions": "1. Simmer milk in a heavy-bottomed pot and add rinsed soaked rice.\n2. Cook on low flame, stirring frequently, until rice softens and milk thickens.\n3. Stir in sugar/honey and crushed cardamom; serve warm or chilled.",
+    "ingredients": [
+      {
+        "name": "Milk",
+        "quantity": 0.75,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 80,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Sugar",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Homestyle Gajar Ka Halwa",
+    "category": "Desserts",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 40,
+    "difficulty": "Medium",
+    "servings": 3,
+    "image_path": "assets/images/recipes/homestyle_gajar_ka_halwa.svg",
+    "description": "Grated sweet carrots slow-cooked in milk until caramelized and aromatic with cardamom.",
+    "calories_est": 325,
+    "instructions": "1. Grate fresh carrots finely and sauté in 1 tbsp ghee for 5 minutes.\n2. Pour in milk and simmer until milk reduces completely.\n3. Fold in sugar and cardamom; serve warm.",
+    "ingredients": [
+      {
+        "name": "Carrots",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.5,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Sugar",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Caramelized Apple & Banana Toast",
+    "category": "Desserts",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/caramelized_apple_banana_toast.svg",
+    "description": "Warm cinnamon-sautéed apples and bananas served over crisp golden toast with yogurt.",
+    "calories_est": 270,
+    "instructions": "1. Sauté sliced apples and bananas in a pan with cinnamon for 4 minutes until tender.\n2. Toast bread slices until crisp.\n3. Spread yogurt or butter on toast and pile warm fruit on top.",
+    "ingredients": [
+      {
+        "name": "Apples",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "High-Protein Spinach & Paneer Power Bowl",
+    "category": "Healthy Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/paneer_power_bowl.jpg",
+    "description": "Balanced macro bowl with pan-seared paneer, garlic spinach, grated carrots, and tomatoes.",
+    "calories_est": 365,
+    "instructions": "1. Lightly sear cubed paneer with turmeric and black pepper.\n2. Sauté spinach and carrots with minced garlic for 3 minutes.\n3. Serve over a modest scoop of rice with fresh diced tomatoes and lemon.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Rice",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Overnight Apple & Banana Oats Jar",
+    "category": "Healthy Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 10,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/recipes/overnight_apple_banana_oats_jar.svg",
+    "description": "Zero-cook fiber-rich breakfast jar soaking oats in milk and yogurt with diced apples and bananas.",
+    "calories_est": 310,
+    "instructions": "1. Combine rolled oats, milk, and yogurt in a jar.\n2. Fold in grated or diced apple and cinnamon.\n3. Chill at least 2 hours (or overnight) and top with fresh sliced banana.",
+    "ingredients": [
+      {
+        "name": "Oats",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.15,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Apples",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 50,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Green Spinach Apple Detox Smoothie",
+    "category": "Healthy Meals",
+    "dietary_category": "Vegan",
+    "cooking_time": 8,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/recipes/green_spinach_apple_detox_smoothie.svg",
+    "description": "Refreshing nutrient-dense smoothie blending fresh spinach, crisp apple, banana, and lemon.",
+    "calories_est": 210,
+    "instructions": "1. Core and chop apple and peel ripe banana.\n2. Blend with fresh spinach leaves, cold water, and a squeeze of lemon until silky smooth.\n3. Serve immediately.",
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "quantity": 75,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Apples",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Steamed Vegetable & Egg Protein Plate",
+    "category": "Healthy Meals",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 18,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/veg_egg_protein_plate.jpg",
+    "description": "Clean whole-food plate with soft-boiled eggs, sautéed spinach, carrots, and tomatoes.",
+    "calories_est": 295,
+    "instructions": "1. Soft-boil eggs for 7 minutes and peel.\n2. Lightly steam or sauté carrots and spinach with garlic.\n3. Plate with sliced fresh tomatoes and whole-grain toast.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bread",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Light Carrot, Lentil & Tomato Soup",
+    "category": "Healthy Meals",
+    "dietary_category": "Vegan",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/light_carrot_lentil_tomato_soup.svg",
+    "description": "Warming, low-calorie immunity soup packed with red lentils, carrots, onions, and tomatoes.",
+    "calories_est": 240,
+    "instructions": "1. Sauté onions, garlic, and chopped carrots in 1 tsp oil.\n2. Add tomatoes, rinsed lentils, turmeric, and 3 cups water.\n3. Simmer 20 minutes until lentils break down into a hearty broth.",
+    "ingredients": [
+      {
+        "name": "Lentils",
+        "quantity": 120,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Egg & Spinach Omelette Wrap",
+    "category": "Indian Breakfast",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 1,
+    "image_path": "assets/images/omelette_wrap.jpg",
+    "description": "Fluffy herb omelette stuffed with wilted spinach and diced tomatoes.",
+    "calories_est": 265,
+    "instructions": "1. Whisk eggs with salt, black pepper, and turmeric.\n2. Wilt spinach and tomatoes in a pan, pour eggs over, and cook until set.\n3. Fold in half and serve warm.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Sweet Carrot & Apple Morning Salad",
+    "category": "Healthy Meals",
+    "dietary_category": "Vegan",
+    "cooking_time": 10,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/sweet_carrot_apple_morning_salad.svg",
+    "description": "Crisp grated carrot and diced apple slaw brightened with lemon juice.",
+    "calories_est": 150,
+    "instructions": "1. Grate carrots coarsely and dice crisp apples.\n2. Toss with lemon juice and a pinch of black salt or cinnamon.\n3. Chill 5 minutes and serve.",
+    "ingredients": [
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Apples",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Lemon",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Milk & Banana French Toast",
+    "category": "Indian Breakfast",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 15,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/milk_banana_french_toast.svg",
+    "description": "Quick pan-toasted bread soaked in milk and egg custard, topped with sliced bananas.",
+    "calories_est": 340,
+    "instructions": "1. Whisk eggs, milk, and a pinch of cinnamon in a shallow bowl.\n2. Dip bread slices briefly and sear on a buttered pan until golden.\n3. Top with sliced ripe bananas.",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.15,
+        "unit": "litres",
+        "is_optional": false
+      },
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Jeera Aloo (Cumin Spiced Potatoes)",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 20,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/jeera_aloo_cumin_spiced_potatoes.svg",
+    "description": "Quick North Indian comfort dish of boiled potato cubes tossed in roasted cumin and turmeric.",
+    "calories_est": 250,
+    "instructions": "1. Boil and cube potatoes.\n2. Crackle generous cumin seeds in hot oil, add turmeric and diced potatoes.\n3. Pan-toss 6 minutes until edges crisp; finish with lemon juice.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Paneer Fried Rice",
+    "category": "Indian Dinner",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/paneer_fried_rice.svg",
+    "description": "Indo-Chinese spiced fried rice studded with golden paneer cubes, carrots, and onions.",
+    "calories_est": 430,
+    "instructions": "1. Sear paneer cubes until lightly browned.\n2. Stir-fry garlic, carrots, and onions on high heat.\n3. Toss with cooked rice, soy sauce, pepper, and paneer.",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Paneer",
+        "quantity": 150,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Garlic Butter Spinach Toast",
+    "category": "Snacks",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 12,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/garlic_spinach_toast.jpg",
+    "description": "Crisp toasted bread topped with creamy garlic spinach and crumbled paneer.",
+    "calories_est": 280,
+    "instructions": "1. Wilt chopped spinach with garlic and a splash of milk.\n2. Toast bread slices until golden.\n3. Spoon garlic spinach over toast and crumble paneer on top.",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "quantity": 4,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 100,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.05,
+        "unit": "litres",
+        "is_optional": true
+      },
+      {
+        "name": "Paneer",
+        "quantity": 60,
+        "unit": "grams",
+        "is_optional": true
+      }
+    ]
+  },
+  {
+    "name": "Creamy Potato & Spinach Soup",
+    "category": "Vegetarian Meals",
+    "dietary_category": "Vegetarian",
+    "cooking_time": 25,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/creamy_potato_spinach_soup.svg",
+    "description": "Silky blended potato and onion soup enriched with milk and vibrant green spinach.",
+    "calories_est": 265,
+    "instructions": "1. Simmer diced potatoes and onions in water until soft.\n2. Stir in fresh spinach and a splash of milk.\n3. Blend smooth and season with nutmeg and black pepper.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Spinach",
+        "quantity": 120,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.15,
+        "unit": "litres",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Chickpea & Potato Masala",
+    "category": "Indian Lunch",
+    "dietary_category": "Vegan",
+    "cooking_time": 30,
+    "difficulty": "Easy",
+    "servings": 3,
+    "image_path": "assets/images/recipes/chickpea_potato_masala.svg",
+    "description": "Hearty protein-and-carb masala combining chickpeas and potatoes in tomato onion sauce.",
+    "calories_est": 385,
+    "instructions": "1. Sauté onions, garlic, and tomatoes with cumin and garam masala.\n2. Add diced potatoes and cooked chickpeas with 1 cup water.\n3. Simmer 15 minutes until potatoes are tender and gravy thickens.",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": 200,
+        "unit": "grams",
+        "is_optional": false
+      },
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      }
+    ]
+  },
+  {
+    "name": "Spiced Egg & Potato Skillet",
+    "category": "Non-Vegetarian Meals",
+    "dietary_category": "Eggetarian",
+    "cooking_time": 22,
+    "difficulty": "Easy",
+    "servings": 2,
+    "image_path": "assets/images/recipes/spiced_egg_potato_skillet.svg",
+    "description": "Crispy pan-roasted potatoes, onions, and tomatoes topped with sunny-side-up eggs.",
+    "calories_est": 360,
+    "instructions": "1. Pan-fry small potato cubes with onions until golden.\n2. Toss in diced tomatoes and spinach.\n3. Crack eggs on top, cover 4 minutes until whites set.",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": 2,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Eggs",
+        "quantity": 3,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Onions",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": false
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1,
+        "unit": "pieces",
+        "is_optional": true
+      }
+    ]
+  }
+]

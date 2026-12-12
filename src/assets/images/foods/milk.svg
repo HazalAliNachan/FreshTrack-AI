@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Milk">
+  <defs>
+    <linearGradient id="fbg-4182689040" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F1E8"/>
+      <stop offset="100%" stop-color="#EAE3D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#fbg-4182689040)"/>
+  
+        <ellipse cx="200" cy="322" rx="76" ry="20" fill="#000000" opacity="0.1"/>
+        <path d="M168,94 L232,94 L232,126 L256,165 L256,302 Q256,318 238,318 L162,318 Q144,318 144,302 L144,165 L168,126 Z" fill="#FFFFFF" stroke="#B7C6C0" stroke-width="4"/>
+        <rect x="162" y="74" width="76" height="24" rx="8" fill="#183B37"/>
+        <rect x="148" y="205" width="104" height="58" fill="#DDF7CB"/>
+        <path d="M148,185 L252,185 L252,302 Q252,312 238,312 L162,312 Q148,312 148,302 Z" fill="#FBFBF8" opacity="0.65"/>
+        
+</svg>

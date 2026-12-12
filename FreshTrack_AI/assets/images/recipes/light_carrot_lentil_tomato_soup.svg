@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Light Carrot, Lentil &amp; Tomato Soup">
+  <defs>
+    <linearGradient id="bg-3178761506" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4EFE8"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+    <radialGradient id="light-3178761506" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-3178761506)"/>
+  <rect width="800" height="500" fill="url(#light-3178761506)"/>
+  <path d="M-20,320 L185,500 L-20,500 Z" fill="#E3DDD0" opacity="0.72"/>
+  <g transform="translate(650,255) rotate(12)" opacity="0.9"><rect x="-4" y="-12" width="8" height="125" rx="4" fill="#9AA3A0"/><ellipse cx="0" cy="-32" rx="18" ry="26" fill="#C2C9C6" stroke="#8C9592" stroke-width="1.5"/></g>
+  
+        <ellipse cx="400" cy="268" rx="178" ry="140" fill="#000000" opacity="0.09"/>
+        <circle cx="400" cy="252" r="168" fill="#FFFDF9" stroke="#D7CBBA" stroke-width="4"/>
+        <circle cx="400" cy="252" r="134" fill="#C53A26"/>
+        <circle cx="400" cy="252" r="116" fill="#E3644B" opacity="0.45"/>
+        <path d="M335,235 Q395,185 458,238 Q485,295 405,310 Q345,305 358,255" fill="none" stroke="#FFFBEB" stroke-width="5.5" stroke-linecap="round" opacity="0.82"/>
+        <g transform="translate(447.5,266.5) rotate(26.0)"><circle r="6" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(323.9,266.1) rotate(188.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(454.5,195.2) rotate(351.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(411.2,286.6) rotate(153.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(333.0,221.5) rotate(316.0)"><circle r="4" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(508.5,244.3) rotate(118.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(360.8,280.3) rotate(281.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(397.7,198.0) rotate(83.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+    <g transform="translate(478.3,302.8) rotate(246.0)"><circle r="5" fill="#4A8B82" opacity="0.85"/></g>
+    <g transform="translate(336.9,249.6) rotate(48.5)"><circle r="10" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/><circle r="4" fill="#FDBA74" opacity="0.85"/></g>
+    <g transform="translate(469.7,216.7) rotate(211.0)"><circle r="11" fill="#D93829" stroke="#A62115" stroke-width="1.2"/><circle cx="-3" cy="-2" r="2.2" fill="#FCD34D" opacity="0.85"/><circle cx="3" cy="2" r="2" fill="#FCD34D" opacity="0.85"/><ellipse cx="-4" cy="-5" rx="3" ry="1.5" fill="#FFFFFF" opacity="0.35"/></g>
+    <g transform="translate(382.8,323.9) rotate(13.5)"><circle r="9" fill="none" stroke="#9D174D" stroke-width="2.4" opacity="0.85"/><circle r="5.5" fill="none" stroke="#F472B6" stroke-width="1.4" opacity="0.7"/></g>
+        <g transform="translate(565,318) rotate(-18)">
+          <rect x="-46" y="-26" width="92" height="52" rx="10" fill="#B57536"/>
+          <rect x="-40" y="-20" width="80" height="40" rx="7" fill="#E9C88E"/>
+        </g>
+        
+</svg>

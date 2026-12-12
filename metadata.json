@@ -1,0 +1,8 @@
+{
+  "name": "FreshTrack AI",
+  "description": "Smart Food Expiry Tracker and Intelligent Recipe Recommendation System — Complete Python & Streamlit Project Workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
